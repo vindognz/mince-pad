@@ -1,0 +1,22 @@
+=-=-=-=-=-=-=-=-=-=
+
+"Mince pad" - 2x4 (8 key) macropad
+            - OLED with silly cat character (bongo cat?)
+	    - Some logo on the pcb silkscreen
+
+MCU - Seeed XIAO RP2040
+
+Firmware - CircuitPython
+(host software also Python)
+
+Parts type - Ideally some SMD components to challenge myself a bit
+
+Possible bindings - Discord mute/deafen/undo
+                  - OBS recording start/stop
+                  - Maybe an OBS scene switcher???
+                  - Media prev/play-pause/next keys
+
+Case - Simple because I'm bad at CAD
+     - Built in stand would be EPIC but probably unrealistic
+
+=-=-=-=-=-=-=-=-=-=
