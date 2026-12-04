@@ -572,6 +572,334 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "XIAO_RP2040:MOUDLE-SEEEDUINO-XIAO"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -16.51 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MOUDLE-SEEEDUINO-XIAO"
+				(at -3.81 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -16.51 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -16.51 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MOUDLE-SEEEDUINO-XIAO_0_1"
+				(rectangle
+					(start -16.51 10.16)
+					(end 19.05 -10.16)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MOUDLE-SEEEDUINO-XIAO_1_1"
+				(pin passive line
+					(at -19.05 7.62 0)
+					(length 2.54)
+					(name "PA02_A0_D0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 5.08 0)
+					(length 2.54)
+					(name "PA4_A1_D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 2.54 0)
+					(length 2.54)
+					(name "PA10_A2_D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 0 0)
+					(length 2.54)
+					(name "PA11_A3_D3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -2.54 0)
+					(length 2.54)
+					(name "PA8_A4_D4_SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -5.08 0)
+					(length 2.54)
+					(name "PA9_A5_D5_SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -7.62 0)
+					(length 2.54)
+					(name "PB08_A6_D6_TX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -7.62 180)
+					(length 2.54)
+					(name "PB09_A7_D7_RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -5.08 180)
+					(length 2.54)
+					(name "PA7_A8_D8_SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -2.54 180)
+					(length 2.54)
+					(name "PA5_A9_D9_MISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 0 180)
+					(length 2.54)
+					(name "PA6_A10_D10_MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 2.54 180)
+					(length 2.54)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 5.08 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 7.62 180)
+					(length 2.54)
+					(name "5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -826,34 +1154,22 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "symbols:Seeeduino_Xiao_rp2040"
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
-			(in_bom no)
+			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -10.16 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Seeeduino Xiao rp2040"
-				(at -10.16 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PCM_marbastlib-xp-promicroish:Xiao_rp2040_ACH"
-				(at 0 -30.48 0)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -863,18 +1179,17 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at -12.7 7.62 0)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Description" "Symbol for a Seeeduino Xiao rp2040"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -885,11 +1200,44 @@
 					)
 				)
 			)
-			(symbol "Seeeduino_Xiao_rp2040_1_0"
-				(pin bidirectional line
-					(at -12.7 7.62 0)
-					(length 2.54)
-					(name "P26"
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -904,404 +1252,51 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at -12.7 5.08 0)
-					(length 2.54)
-					(name "P27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "P28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 0 0)
-					(length 2.54)
-					(name "P29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "P6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -5.08 0)
-					(length 2.54)
-					(name "P7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 -7.62 0)
-					(length 2.54)
-					(name "P0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 12.7 7.62 180)
-					(length 2.54)
-					(name "5V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 12.7 5.08 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 0 180)
-					(length 2.54)
-					(name "P3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "P4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -5.08 180)
-					(length 2.54)
-					(name "P2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -7.62 180)
-					(length 2.54)
-					(name "P1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 2.54 -12.7 90)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 5.08 -12.7 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -2.54 12.7 270)
-					(length 2.54)
-					(name "DIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 0 12.7 270)
-					(length 2.54)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 2.54 12.7 270)
-					(length 2.54)
-					(name "RST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 5.08 12.7 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
-			(symbol "Seeeduino_Xiao_rp2040_1_1"
-				(rectangle
-					(start -10.16 10.16)
-					(end 10.16 -10.16)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 			)
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 121.92 72.39)
-		(uuid "03444fd9-6b43-4131-bad1-aa042cae3b63")
+	(junction
+		(at 125.73 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "879cf4ed-2d17-4932-9fdb-aba5a4bb943c")
+	)
+	(junction
+		(at 125.73 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a88386eb-41e4-4a61-8a19-9f011e6bf275")
 	)
 	(no_connect
-		(at 121.92 97.79)
-		(uuid "3815ff50-f85c-482a-8013-d63d50e699d6")
+		(at 119.38 106.68)
+		(uuid "0c9fb630-6a60-4fba-b506-8b8da27d8e34")
 	)
 	(no_connect
-		(at 116.84 72.39)
-		(uuid "6444b289-f18f-4c68-becf-aa09718993d6")
+		(at 119.38 114.3)
+		(uuid "65820c98-f4ce-4095-bd10-4a89aec2df58")
 	)
 	(no_connect
-		(at 129.54 77.47)
-		(uuid "70b39207-2117-425a-a6e9-af6c5b8f3726")
+		(at 119.38 121.92)
+		(uuid "aa470d1e-9d5f-4849-b4dc-6d6faa8a6889")
 	)
 	(no_connect
-		(at 129.54 85.09)
-		(uuid "753d5c70-6a46-49aa-a424-3986cb72eed5")
-	)
-	(no_connect
-		(at 114.3 72.39)
-		(uuid "9588ed6e-2e91-445a-8504-2fa5da68042f")
-	)
-	(no_connect
-		(at 129.54 92.71)
-		(uuid "ae7174df-1bfe-4246-8ee5-d46f4c77b534")
-	)
-	(no_connect
-		(at 119.38 72.39)
-		(uuid "d12606c5-f0ef-40f2-8a76-7f3e271d17e5")
-	)
-	(no_connect
-		(at 119.38 97.79)
-		(uuid "d43447e4-3fb1-4bdc-a7a2-e408a8c7c94e")
-	)
-	(no_connect
-		(at 104.14 92.71)
-		(uuid "eec20c57-5a72-465d-8f65-151bad1b8739")
+		(at 78.74 121.92)
+		(uuid "d4d3eab8-0a91-4677-8bbc-ab6ba9a7a651")
 	)
 	(wire
 		(pts
@@ -1505,6 +1500,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 109.22) (xy 119.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4ee36bd-3ef9-440f-80d0-9e9af3cc6e73")
+	)
+	(wire
+		(pts
 			(xy 148.59 118.11) (xy 151.13 118.11)
 		)
 		(stroke
@@ -1512,6 +1517,16 @@
 			(type default)
 		)
 		(uuid "d1a8b39f-29be-4b00-8429-c683c1bf6adf")
+	)
+	(wire
+		(pts
+			(xy 125.73 111.76) (xy 119.38 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2535732-105a-4a78-a00f-e41ac510474f")
 	)
 	(wire
 		(pts
@@ -1584,7 +1599,7 @@
 		(uuid "03aad42f-d908-44af-ba52-2d6840ba3ac5")
 	)
 	(label "COL0"
-		(at 104.14 77.47 180)
+		(at 78.74 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1624,7 +1639,7 @@
 		(uuid "19fcf64f-2f45-45b9-aec8-1206ad0bc13c")
 	)
 	(label "SCL"
-		(at 104.14 90.17 180)
+		(at 78.74 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1664,7 +1679,7 @@
 		(uuid "4355e330-a263-4d86-8ed9-4914644f8c65")
 	)
 	(label "COL3"
-		(at 104.14 85.09 180)
+		(at 78.74 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1684,7 +1699,7 @@
 		(uuid "55889021-be14-4905-b367-838f5d4f895c")
 	)
 	(label "COL2"
-		(at 104.14 82.55 180)
+		(at 78.74 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1744,7 +1759,7 @@
 		(uuid "a080d9ad-dd60-4210-a716-c7f7efc8a645")
 	)
 	(label "ROW0"
-		(at 129.54 90.17 0)
+		(at 119.38 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1754,7 +1769,7 @@
 		(uuid "ae4a8adc-019d-4bb6-a041-0aa0e8959f91")
 	)
 	(label "SDA"
-		(at 104.14 87.63 180)
+		(at 78.74 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1764,7 +1779,7 @@
 		(uuid "b53af1cb-f5ad-460e-849a-a8870c41983c")
 	)
 	(label "ROW1"
-		(at 129.54 87.63 0)
+		(at 119.38 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1814,7 +1829,7 @@
 		(uuid "f3870066-736e-4dac-8b6c-253215f9e999")
 	)
 	(label "COL1"
-		(at 104.14 80.01 180)
+		(at 78.74 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2447,6 +2462,122 @@
 		)
 	)
 	(symbol
+		(lib_id "XIAO_RP2040:MOUDLE-SEEEDUINO-XIAO")
+		(at 97.79 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d700eb4-c3d4-4978-bb98-af02aad1822e")
+		(property "Reference" "U1"
+			(at 99.06 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MOUDLE-SEEEDUINO-XIAO"
+			(at 99.06 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kicad_care_package_footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
+			(at 81.28 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "11"
+			(uuid "1c84cd5d-4b46-44fb-b564-6026bc358e8f")
+		)
+		(pin "12"
+			(uuid "a4bebf23-8f6d-4807-b72a-48c867cabe6e")
+		)
+		(pin "13"
+			(uuid "0ef73784-859a-47fe-9713-2d723dec3091")
+		)
+		(pin "14"
+			(uuid "0c22a777-eb1d-4a3d-8dc0-27ed2b729426")
+		)
+		(pin "1"
+			(uuid "8edd95a2-615e-4d47-aa44-659c43057e1c")
+		)
+		(pin "9"
+			(uuid "eba2aeee-5d03-4653-a4d6-fb22218dd074")
+		)
+		(pin "8"
+			(uuid "e3669cd4-92ca-4eb0-94cb-795534db8ad7")
+		)
+		(pin "7"
+			(uuid "fdf9c211-0487-471f-b486-5402e8ba0552")
+		)
+		(pin "6"
+			(uuid "49075bce-7410-462a-a7ae-c8e71be35e9f")
+		)
+		(pin "5"
+			(uuid "8de5a6d4-6114-4e61-9f4c-82f17f170d2a")
+		)
+		(pin "4"
+			(uuid "2189ce9a-ad3f-4795-ae8e-ac5121b251ca")
+		)
+		(pin "3"
+			(uuid "6e9b129b-0b8e-415f-b746-eaead7027c55")
+		)
+		(pin "10"
+			(uuid "84b56e43-bb25-4226-9699-206149cd2451")
+		)
+		(pin "2"
+			(uuid "0e1dd873-0725-4998-a52c-6bc0116763da")
+		)
+		(instances
+			(project "mince-pad"
+				(path "/db7c16f0-2144-46b0-ae5f-3ed4176c3c68"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148W")
 		(at 243.84 91.44 0)
 		(unit 1)
@@ -2909,18 +3040,29 @@
 		)
 	)
 	(symbol
-		(lib_id "symbols:Seeeduino_Xiao_rp2040")
-		(at 116.84 85.09 0)
+		(lib_id "power:PWR_FLAG")
+		(at 125.73 111.76 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9c92d4e6-d4d2-48e0-b545-e7ae06297710")
-		(property "Reference" "U1"
-			(at 106.426 68.326 0)
+		(uuid "a3486866-a97f-4855-b417-b6e43d7eac36")
+		(property "Reference" "#FLG02"
+			(at 127.635 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 128.524 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2930,19 +3072,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Seeeduino Xiao rp2040"
-			(at 106.426 70.866 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PCM_marbastlib-xp-promicroish:Xiao_rp2040_ACH"
-			(at 116.84 115.57 0)
+		(property "Footprint" ""
+			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2953,7 +3084,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 77.47 0)
+			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2963,8 +3094,8 @@
 				)
 			)
 		)
-		(property "Description" "Symbol for a Seeeduino Xiao rp2040"
-			(at 116.84 85.09 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2973,71 +3104,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "19"
-			(uuid "6a222e1b-8879-4139-b541-3d7fc8e1c36e")
 		)
 		(pin "1"
-			(uuid "784e576b-c843-4895-a463-f99975e79aad")
-		)
-		(pin "2"
-			(uuid "7f4917c5-e556-4760-a4c4-bb7fed20530c")
-		)
-		(pin "3"
-			(uuid "2d13afb1-e362-457f-a12a-3db66f96b0b5")
-		)
-		(pin "4"
-			(uuid "775eaff8-2766-470e-84ea-90fa8b4bf804")
-		)
-		(pin "5"
-			(uuid "7e592152-6c23-46ba-86b2-07bf858d2c2f")
-		)
-		(pin "6"
-			(uuid "4063bb9d-b1ef-46f6-b3a9-cef8ad0bd0e5")
-		)
-		(pin "7"
-			(uuid "c4a9fd24-c3a6-4203-9c49-8107cd15a45c")
-		)
-		(pin "8"
-			(uuid "90cef9c8-afb2-4c30-9cdc-12bc45a4addf")
-		)
-		(pin "9"
-			(uuid "7d1f432f-b8b0-4074-850a-14be5fd8bfa9")
-		)
-		(pin "10"
-			(uuid "8c00feba-52e9-4894-85d8-c449694d855d")
-		)
-		(pin "11"
-			(uuid "67f9a000-76c9-40a2-bd9e-e36c724f8cee")
-		)
-		(pin "12"
-			(uuid "51f9ef62-2f00-4dc8-8535-cf2961f21612")
-		)
-		(pin "13"
-			(uuid "7d1214de-5a20-494e-b89c-bb09303e43d1")
-		)
-		(pin "14"
-			(uuid "fe2a17f0-9180-4486-8111-cd6436992625")
-		)
-		(pin "17"
-			(uuid "e4982c87-b49c-46a5-b206-ec6ccb62a9f8")
-		)
-		(pin "18"
-			(uuid "721e7bd8-3b72-415e-b1ab-131d3d1ac161")
-		)
-		(pin "22"
-			(uuid "dd35abdb-7387-4bb4-9d6b-8f6a1d5ea46f")
-		)
-		(pin "21"
-			(uuid "162f74f3-6423-4828-ae63-30cd0f82d745")
-		)
-		(pin "20"
-			(uuid "df0760a6-dd9c-4eab-9df7-0f330200db2b")
+			(uuid "fd0918b7-786b-4de8-a125-40f08233c12f")
 		)
 		(instances
 			(project "mince-pad"
 				(path "/db7c16f0-2144-46b0-ae5f-3ed4176c3c68"
-					(reference "U1")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -3372,7 +3446,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 129.54 82.55 270)
+		(at 125.73 111.76 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3380,10 +3454,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dbe536f8-2c12-453c-90e3-0f156d7d097c")
 		(property "Reference" "#PWR03"
-			(at 125.73 82.55 0)
+			(at 125.73 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3394,18 +3467,18 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 133.35 82.5499 90)
+			(at 126.492 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 82.55 0)
+			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3416,7 +3489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 82.55 0)
+			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3427,7 +3500,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 129.54 82.55 0)
+			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3451,7 +3524,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 80.01 90)
+		(at 125.73 109.22 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3459,10 +3532,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ebac6f48-9e97-4964-a4a8-a4050dc94428")
 		(property "Reference" "#PWR04"
-			(at 135.89 80.01 0)
+			(at 125.73 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3473,7 +3545,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 80.0099 90)
+			(at 127.254 107.442 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3484,7 +3556,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 80.01 0)
+			(at 125.73 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3495,7 +3567,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 80.01 0)
+			(at 125.73 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3506,7 +3578,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 80.01 0)
+			(at 125.73 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3624,6 +3696,84 @@
 			(project "mince-pad"
 				(path "/db7c16f0-2144-46b0-ae5f-3ed4176c3c68"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 125.73 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f0da0478-c500-4358-8c28-4d82b1c275fb")
+		(property "Reference" "#FLG01"
+			(at 127.635 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 128.524 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 125.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d151b5dc-49aa-43e1-bce4-0ad3e2c51948")
+		)
+		(instances
+			(project "mince-pad"
+				(path "/db7c16f0-2144-46b0-ae5f-3ed4176c3c68"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
