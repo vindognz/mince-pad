@@ -1870,7 +1870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 242.57 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1950,7 +1950,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 186.69 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2232,7 +2232,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 242.57 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2312,7 +2312,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 186.69 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2710,7 +2710,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 222.25 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3237,7 +3237,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 204.47 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3396,7 +3396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 204.47 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3912,7 +3912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "kicad_care_package_footprints:SW_Cherry_MX_1.00u_PCB"
 			(at 222.25 99.06 0)
 			(hide yes)
 			(show_name no)
