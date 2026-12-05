@@ -3,7 +3,7 @@ title: "MincePad"
 github: "https://github.com/vindognz/mince-pad"
 description: "to update: custom knockoff streamdeck"
 created_at: "2026-12-03"
-total_time: "4h"
+total_time: "6h 30m"
 ---
 
 # December 4, 2026: Scoping and planning
@@ -27,5 +27,20 @@ This was relatively easy in KiCad, but I had a few confusing moments with librar
 Got there eventually though, and we're ready to route our PCB!
 
 ![](https://fabricate.hackclub-assets.com/a084ad8ca2ef3365b651fa01bc821c5c43ff6d5f3093b6855da05afbd5949079/image-png/schematic.png)
+
+**Total time spent: 2h 30m**
+
+# December 6, 2026: Routed the PCB!
+<!-- fabricate:entry 4747 -->
+
+I've finished routing the PCB and added some mounting holes for the final assembly.
+
+I also updated the footprints and 3D models a few times to help when I jump into CAD.
+(This took me a whilee.)
+
+There's still some final checks to do before moving on, but the board is really starting to come together!
+
+![](https://fabricate.hackclub-assets.com/6343cec52c9b7d5080d5f1b737b96bd0adea6f24b65a919c386413402e93e438/image-png/3d-pcb.png)
+![](https://fabricate.hackclub-assets.com/82d90891fb0c831b00d2021aebe117b8e3f7b9d676cbec0c11adfc83f1fe3173/image-png/pcb.png)
 
 **Total time spent: 2h 30m**
