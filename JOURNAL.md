@@ -3,7 +3,7 @@ title: "MincePad"
 github: "https://github.com/vindognz/mince-pad"
 description: "to update: custom knockoff streamdeck"
 created_at: "2026-12-03"
-total_time: "6h 30m"
+total_time: "8h 30m"
 ---
 
 # December 4, 2026: Scoping and planning
@@ -44,3 +44,20 @@ There's still some final checks to do before moving on, but the board is really 
 ![](https://fabricate.hackclub-assets.com/82d90891fb0c831b00d2021aebe117b8e3f7b9d676cbec0c11adfc83f1fe3173/image-png/pcb.png)
 
 **Total time spent: 2h 30m**
+
+# December 9, 2026: PCB tweaks and clean DRC.
+<!-- fabricate:entry 5501 -->
+
+In this time, I:
+* Resolved all DRC warnings/errors that weren't just cosmetic,
+* Filled some void on the back of the PCB with a silkscreen design,
+* Exported Gerbers for manufacture.
+
+This was all relatively simple, but I sunk so much time getting the silkscreen perfect.
+
+I think I'm heading into CAD next!
+
+![](https://fabricate.hackclub-assets.com/2b758dd5cb2508b51c5316b97fb022c5de868a770c0332cc7c139a8da5d62cc3/image-png/backsilk.png)
+![](https://fabricate.hackclub-assets.com/b384ac8204fb34b6455cc83ab131f4d5e7d0dbce14c9ddc2870f7ef957bbf9bc/image-png/cleandrc.png)
+
+**Total time spent: 2h**
