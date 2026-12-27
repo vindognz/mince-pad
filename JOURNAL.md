@@ -3,7 +3,7 @@ title: "MincePad"
 github: "https://github.com/vindognz/mince-pad"
 description: "to update: custom knockoff streamdeck"
 created_at: "2026-12-03"
-total_time: "8h 30m"
+total_time: "11h 30m"
 ---
 
 # December 4, 2026: Scoping and planning
@@ -61,3 +61,20 @@ I think I'm heading into CAD next!
 ![](https://fabricate.hackclub-assets.com/b384ac8204fb34b6455cc83ab131f4d5e7d0dbce14c9ddc2870f7ef957bbf9bc/image-png/cleandrc.png)
 
 **Total time spent: 2h**
+
+# December 27, 2026: Started on CAD
+<!-- fabricate:entry 8018 -->
+
+* Took a break
+* Exported .step from KiCad
+* Fought Fusion360 (Linux and AutoDesk don't like eachother)
+* Decided on a plateless case design with bosses
+* Modelled the plate
+* Started finding sources for components
+
+This all happened progressively over the time since my last journal.
+
+![](https://fabricate.hackclub-assets.com/490d3bd57aed5a557dfb87a3f5e23f9208003eeb409155ccdf0f008f07405590/image-png/fusion.png)
+![](https://fabricate.hackclub-assets.com/1438cafc22d7317b84f8312d35778be4ccc65c6bbe24ede72fccae3ae6237ab5/image-png/plate.png)
+
+**Total time spent: 3h**
