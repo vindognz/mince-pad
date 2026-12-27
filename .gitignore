@@ -5,3 +5,4 @@ fp-info-cache
 *.bak
 
 libs-backup/
+kicad/.history/
