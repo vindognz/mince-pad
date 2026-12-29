@@ -9,3 +9,4 @@ kicad/.history/
 
 .venv/
 firmware/discord_secrets.py
+firmware/discord-token.txt
