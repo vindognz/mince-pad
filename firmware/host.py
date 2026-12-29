@@ -38,6 +38,14 @@ settings = client.get_voice_settings()["data"]
 print("Muted:", settings["mute"], "Deafened:", settings["deaf"])
 
 while True:
-    input("Press Enter to toggle mute ")
-    muted = client.get_voice_settings()["data"]["mute"]
-    client.set_voice_settings(mute=not muted)
+    command = input("mute or deafen? ")
+    settings = client.get_voice_settings()["data"]
+
+    if command == "deafen":
+        client.set_voice_settings(deaf=not settings["deaf"])
+    elif command == "mute":
+        if settings["mute"] or settings["deaf"]:
+            client.set_voice_settings(mute=False)
+            client.set_voice_settings(deaf=False)
+        else:
+            client.set_voice_settings(mute=True)
