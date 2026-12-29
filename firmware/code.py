@@ -25,3 +25,6 @@ while True:
     if event:
         state = "pressed" if event.pressed else "released"
         print(event.key_number, state)
+
+    if event.pressed and event.key_number in actions:
+        media.send(actions[event.key_number])
