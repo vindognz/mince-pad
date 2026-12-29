@@ -8,4 +8,4 @@ libs-backup/
 kicad/.history/
 
 .venv/
-firmware/secrets.py
+firmware/discord_secrets.py
