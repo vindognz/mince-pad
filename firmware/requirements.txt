@@ -1,0 +1,4 @@
+pypresence==4.6.2
+pyserial==3.5
+requests==2.34.2
+obsws-python

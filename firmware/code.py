@@ -42,6 +42,12 @@ while True:
                     usb_cdc.data.write(b"deafen\n")
                     first_tap = None
 
+            if event.key_number == 6:
+                usb_cdc.data.write(b"record\n")
+            
+            if event.key_number == 7:
+                usb_cdc.data.write(b"scene\n")
+
     if first_tap is not None:
         waited = (supervisor.ticks_ms() - first_tap) % (1 << 29)
 

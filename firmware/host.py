@@ -1,11 +1,13 @@
 import requests
 import serial
 
+import obsws_python as obs
+
 from pathlib import Path
 from pypresence import Client
 from pypresence.exceptions import PyPresenceException
 
-from discord_secrets import CLIENT_ID, CLIENT_SECRET
+from discord_secrets import CLIENT_ID, CLIENT_SECRET, OBS_PASSWORD
 
 client = Client(CLIENT_ID)
 client.start()
@@ -37,12 +39,32 @@ except (FileNotFoundError, PyPresenceException):
     client.authenticate(get_new_token())
 
 settings = client.get_voice_settings()["data"]
-print("Muted:", settings["mute"], "Deafened:", settings["deaf"])
+print(f"Muted: {settings["mute"]}; Deafened: {settings["deaf"]}")
 
 port = serial.Serial("/dev/ttyACM1")
 
+
+def handle_obs(command):
+    try:
+        cl = obs.ReqClient(host="localhost", port=4455, password=OBS_PASSWORD, timeout=3)
+
+        if command == "record":
+            cl.toggle_record()
+        else:
+            scenes = cl.get_scene_list()
+            names = [scene["sceneName"] for scene in scenes.scenes]
+            current = names.index(scenes.current_program_scene_name)
+            # OBS sends the list bottom-first, so -1 moves down
+            cl.set_current_program_scene(names[(current - 1) % len(names)])
+
+        cl.disconnect()
+    except Exception as error:
+        print("OBS failed:", error)
+
+
 while True:
     command = port.readline().decode().strip()
+    # command = input(">>> ")
     settings = client.get_voice_settings()["data"]
 
     if command == "deafen":
@@ -53,3 +75,5 @@ while True:
             client.set_voice_settings(deaf=False)
         else:
             client.set_voice_settings(mute=True)
+    if command in ("record", "scene"):
+        handle_obs(command)
