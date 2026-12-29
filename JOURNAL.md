@@ -3,7 +3,7 @@ title: "MincePad"
 github: "https://github.com/vindognz/mince-pad"
 description: "to update: custom knockoff streamdeck"
 created_at: "2026-12-03"
-total_time: "11h 30m"
+total_time: "16h"
 ---
 
 # December 4, 2026: Scoping and planning
@@ -78,3 +78,22 @@ This all happened progressively over the time since my last journal.
 ![](https://fabricate.hackclub-assets.com/1438cafc22d7317b84f8312d35778be4ccc65c6bbe24ede72fccae3ae6237ab5/image-png/plate.png)
 
 **Total time spent: 3h**
+
+# December 29, 2026: Firmware + finished CAD
+<!-- fabricate:entry 8395 -->
+
+Yesterday I finished the case in Fusion360, and today was a LOT...
+
+I wrote the entire firmware, including:
+* CircuitPython key matrix + media keys
+* Discord mute/deafen button through official RPC
+  * Tap/double tap detection
+* OBS record and scene switching using WebSocket
+* Bongo cat, using the qmk-bongo art (GPL-2.0)
+
+The host software is completely tested and functional (using input() instead of actual serial commands), but the board is completely untested as I don't have the chip yet.
+
+![](https://fabricate.hackclub-assets.com/3688220ed9b5ad4f2b356d57c2ddf786356cec6b77da4b3548ed0b27b34d416e/image-png/bongocat.png)
+![](https://fabricate.hackclub-assets.com/6d7a7867ba5e9df9b0193a9c079765c731305af4d0d47c42b125ed9bf7265096/image-png/keylayout.png)
+
+**Total time spent: 4h 30m**
