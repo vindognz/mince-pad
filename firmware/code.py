@@ -2,9 +2,13 @@ import board
 import keypad
 import usb_hid
 import usb_cdc
+import supervisor
 
 from adafruit_hid.consumer_control import ConsumerControl
 from adafruit_hid.consumer_control_code import ConsumerControlCode
+
+DOUBLE_TAP_MS = 300
+first_tap = None # time of a tap still waiting
 
 keys = keypad.KeyMatrix(
     row_pins=(board.D8, board.D9),
@@ -32,4 +36,15 @@ while True:
                 media.send(actions[event.key_number])
 
             if event.key_number == 5:
-                usb_cdc.data.write(b"discord\n")
+                if first_tap is None:
+                    first_tap = supervisor.ticks_ms()
+                else:
+                    usb_cdc.data.write(b"deafen\n")
+                    first_tap = None
+
+    if first_tap is not None:
+        waited = (supervisor.ticks_ms() - first_tap) % (1 << 29)
+
+        if waited > DOUBLE_TAP_MS:
+            usb_cdc.data.write(b"mute\n")
+            first_tap = None
