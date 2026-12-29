@@ -6,3 +6,5 @@ fp-info-cache
 
 libs-backup/
 kicad/.history/
+
+.venv/
