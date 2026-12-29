@@ -37,4 +37,7 @@ except (FileNotFoundError, PyPresenceException):
 settings = client.get_voice_settings()["data"]
 print("Muted:", settings["mute"], "Deafened:", settings["deaf"])
 
-client.close()
+while True:
+    input("Press Enter to toggle mute ")
+    muted = client.get_voice_settings()["data"]["mute"]
+    client.set_voice_settings(mute=not muted)
