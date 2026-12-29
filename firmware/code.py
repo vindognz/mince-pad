@@ -30,3 +30,6 @@ while True:
         if event.pressed:
             if event.key_number in actions:
                 media.send(actions[event.key_number])
+
+            if event.key_number == 5:
+                usb_cdc.data.write(b"discord\n")
