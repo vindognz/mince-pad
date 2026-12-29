@@ -14,7 +14,9 @@ keys = keypad.KeyMatrix(
 media = ConsumerControl(usb_hid.devices)
 
 actions = {
+    1: ConsumerControlCode.SCAN_PREVIOUS_TRACK,
     2: ConsumerControlCode.PLAY_PAUSE,
+    3: ConsumerControlCode.SCAN_NEXT_TRACK,
 }
 
 while True:
