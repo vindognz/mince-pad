@@ -1,6 +1,7 @@
 import board
 import keypad
 import usb_hid
+import usb_cdc
 
 from adafruit_hid.consumer_control import ConsumerControl
 from adafruit_hid.consumer_control_code import ConsumerControlCode
@@ -26,5 +27,6 @@ while True:
         state = "pressed" if event.pressed else "released"
         print(event.key_number, state)
 
-    if event.pressed and event.key_number in actions:
-        media.send(actions[event.key_number])
+        if event.pressed:
+            if event.key_number in actions:
+                media.send(actions[event.key_number])
