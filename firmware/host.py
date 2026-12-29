@@ -1,4 +1,6 @@
 import requests
+import serial
+
 from pathlib import Path
 from pypresence import Client
 from pypresence.exceptions import PyPresenceException
@@ -37,8 +39,10 @@ except (FileNotFoundError, PyPresenceException):
 settings = client.get_voice_settings()["data"]
 print("Muted:", settings["mute"], "Deafened:", settings["deaf"])
 
+port = serial.Serial("/dev/ttyACM1")
+
 while True:
-    command = input("mute or deafen? ")
+    command = port.readline().decode().strip()
     settings = client.get_voice_settings()["data"]
 
     if command == "deafen":
