@@ -1,11 +1,21 @@
 import board
 import keypad
+import usb_hid
+
+from adafruit_hid.consumer_control import ConsumerControl
+from adafruit_hid.consumer_control_code import ConsumerControlCode
 
 keys = keypad.KeyMatrix(
     row_pins=(board.D8, board.D9),
     column_pins=(board.D3, board.D2, board.D1, board.D0),
     columns_to_anodes=True
 )
+
+media = ConsumerControl(usb_hid.devices)
+
+actions = {
+    2: ConsumerControlCode.PLAY_PAUSE,
+}
 
 while True:
     event = keys.events.get()
