@@ -3,7 +3,7 @@ title: "MincePad"
 github: "https://github.com/vindognz/mince-pad"
 description: "to update: custom knockoff streamdeck"
 created_at: "2026-12-03"
-total_time: "16h"
+total_time: "19h 30m"
 ---
 
 # December 4, 2026: Scoping and planning
@@ -97,3 +97,19 @@ The host software is completely tested and functional (using input() instead of 
 ![](https://fabricate.hackclub-assets.com/6d7a7867ba5e9df9b0193a9c079765c731305af4d0d47c42b125ed9bf7265096/image-png/keylayout.png)
 
 **Total time spent: 4h 30m**
+
+# December 30, 2026: Finishing touches!
+<!-- fabricate:entry 8504 -->
+
+Since the last journal I:
+* Built the BOM + found a new source for the diodes
+* Wrote the README with renders, schematics, PCB and credits
+* Added the GPL-2.0 license
+* Fixed the .gitignore token typo
+* Exported the bottom plate STL
+* Had my design sanity checked by my friend
+
+![](https://fabricate.hackclub-assets.com/adf57a8c85550be3584ab532f9993c6f821eabb7dc7d5f391d76d3d9b1b23c65/image-png/sanitychec.png)
+![](https://fabricate.hackclub-assets.com/4d4b3a9830ecc71d5ca0435a37ef1e6770186e96c1946feec7163ea7b794a25e/image-png/3d_render.png)
+
+**Total time spent: 3h 30m**
