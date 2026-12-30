@@ -84,7 +84,7 @@ This all happened progressively over the time since my last journal.
 
 Yesterday I finished the case in Fusion360, and today was a LOT...
 
-I wrote the entire firmware, including:
+The entire firmware is done, including:
 * CircuitPython key matrix + media keys
 * Discord mute/deafen button through official RPC
   * Tap/double tap detection
