@@ -10,7 +10,7 @@ I've wanted a Stream Deck for ages, but couldn't justify spending $100+ on one. 
 * OBS record toggler/scene switcher
 * OLED bongo cat
 
-# Firmware
+## Firmware
 The board runs CircuitPython, with `host.py` running on the PC handling Discord and OBS interactions. The PC side is tested using typed commands instead of serial communication, the board code is untested until I have the hardware.
 
 ## Pictures
@@ -25,6 +25,9 @@ The board runs CircuitPython, with `host.py` running on the PC handling Discord 
 ### PCB:
 
 <img src="images/pcb.png" width=700>
+
+## Credits
+Bongo cat frames converted to BMP from [dancarroll/qmk-bongo](https://github.com/dancarroll/qmk-bongo) (GPL-2.0), based on work by j-inc, with art by [@pixelbenny](https://twitter.com/pixelbenny).
 
 ## BOM
 |Part|Type|Quantity|Unit price (NZD)|Line total (NZD)|Link|Vendor|Funding|Notes|
@@ -43,6 +46,3 @@ The board runs CircuitPython, with `host.py` running on the PC handling Discord 
 |AliExpress tax|Tax or fee|1|9.54|9.54||AliExpress|Grant||
 |Total||||97.81|||||
 |Grant total||||82.81|||||
-
-## Credits
-Bongo cat frames converted to BMP from [dancarroll/qmk-bongo](https://github.com/dancarroll/qmk-bongo) (GPL-2.0), based on work by j-inc, with art by [@pixelbenny](https://twitter.com/pixelbenny).
