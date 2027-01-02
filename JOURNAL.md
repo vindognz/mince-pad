@@ -3,7 +3,7 @@ title: "MincePad"
 github: "https://github.com/vindognz/mince-pad"
 description: "to update: custom knockoff streamdeck"
 created_at: "2026-12-03"
-total_time: "19h 30m"
+total_time: "20h"
 ---
 
 # December 4, 2026: Scoping and planning
@@ -113,3 +113,17 @@ Since the last journal I:
 ![](https://fabricate.hackclub-assets.com/4d4b3a9830ecc71d5ca0435a37ef1e6770186e96c1946feec7163ea7b794a25e/image-png/3d_render.png)
 
 **Total time spent: 3h 30m**
+
+# January 2, 2027: Few firmware tweaks
+<!-- fabricate:entry 8848 -->
+
+Review of my firmware led to discovering some undesired behaviour.
+
+In this time, I added graceful handling for dropping serial connections and interactions with the Discord button, while Discord is not running.
+
+A quick journal, but a goodie!
+
+![](https://fabricate.hackclub-assets.com/097367dfbe11b3306b8f6ee13030b6af84e4a6320a152b0d955e52d6f70a98f1/image-png/Screenshot%20from%202027-01-02%2022-40-45.png)
+![](https://fabricate.hackclub-assets.com/142d4fd0830f4e4d6760cd0a02001a15a6c23e16aee479dd25a7008f54df8a56/image-png/Screenshot%20from%202027-01-02%2022-41-24.png)
+
+**Total time spent: 30m**
