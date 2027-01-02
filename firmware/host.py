@@ -107,8 +107,8 @@ def handle_obs(command):
 
 
 
-# for command in read_commands():
-for command in iter(lambda: input("> "), "q"):
+# for command in iter(lambda: input("> "), "q"):
+for command in read_commands():
     if command in ("mute", "deafen"):
         handle_discord(command)
 
