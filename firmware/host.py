@@ -1,5 +1,6 @@
 import requests
 import serial
+import time
 
 import obsws_python as obs
 
@@ -13,6 +14,7 @@ client = Client(CLIENT_ID)
 client.start()
 
 TOKEN_FILE = Path(__file__).parent / "discord_token.txt"
+PORT = "/dev/ttyACM1"
 
 def get_new_token():
     auth = client.authorize(CLIENT_ID, ["rpc", "rpc.voice.read", "rpc.voice.write"])
@@ -39,9 +41,26 @@ except (FileNotFoundError, PyPresenceException):
     client.authenticate(get_new_token())
 
 settings = client.get_voice_settings()["data"]
-print(f"Muted: {settings["mute"]}; Deafened: {settings["deaf"]}")
+print(f"Muted: {settings['mute']}; Deafened: {settings['deaf']}")
 
-port = serial.Serial("/dev/ttyACM1")
+
+def read_commands():
+    waiting = False
+
+    while True:
+        try:
+            with serial.Serial(PORT) as port:
+                print("Connected to", PORT)
+                waiting = False
+
+                while True:
+                    yield port.readline().decode(errors="ignore").strip()
+        except serial.SerialException:
+            if not waiting:
+                print("Waiting for the mince pad...")
+                waiting = True
+
+            time.sleep(2)
 
 
 def handle_obs(command):
@@ -62,9 +81,7 @@ def handle_obs(command):
         print("OBS failed:", error)
 
 
-while True:
-    command = port.readline().decode().strip()
-    # command = input(">>> ")
+for command in read_commands():
     settings = client.get_voice_settings()["data"]
 
     if command == "deafen":
