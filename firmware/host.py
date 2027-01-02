@@ -6,12 +6,9 @@ import obsws_python as obs
 
 from pathlib import Path
 from pypresence import Client
-from pypresence.exceptions import PyPresenceException
+from pypresence.exceptions import ServerError
 
 from discord_secrets import CLIENT_ID, CLIENT_SECRET, OBS_PASSWORD
-
-client = Client(CLIENT_ID)
-client.start()
 
 TOKEN_FILE = Path(__file__).parent / "discord_token.txt"
 PORT = "/dev/ttyACM1"
@@ -35,14 +32,43 @@ def get_new_token():
     TOKEN_FILE.write_text(token)
     return token
 
-try:
-    client.authenticate(TOKEN_FILE.read_text())
-except (FileNotFoundError, PyPresenceException):
-    client.authenticate(get_new_token())
+client = None
 
-settings = client.get_voice_settings()["data"]
-print(f"Muted: {settings['mute']}; Deafened: {settings['deaf']}")
+def connect_discord():
+    global client
+    client = Client(CLIENT_ID)
+    client.start()
 
+    try:
+        client.authenticate(TOKEN_FILE.read_text())
+    except (FileNotFoundError, ServerError):
+        client.authenticate(get_new_token())
+
+def handle_discord(command):
+    global client
+
+    # second attempt reconnects if the old connection has died
+    for attempt in range(2):
+        try:
+            if client is None:
+                connect_discord()
+
+            settings = client.get_voice_settings()["data"]
+
+            if command == "deafen":
+                client.set_voice_settings(deaf=not settings["deaf"])
+            elif settings["mute"] or settings["deaf"]:
+                client.set_voice_settings(mute=False)
+                client.set_voice_settings(deaf=False)
+            else:
+                client.set_voice_settings(mute=True)
+
+            return
+        except Exception as error:
+            client = None
+
+            if attempt == 1:
+                print("Discord failed:", error)
 
 def read_commands():
     waiting = False
@@ -62,7 +88,6 @@ def read_commands():
 
             time.sleep(2)
 
-
 def handle_obs(command):
     try:
         cl = obs.ReqClient(host="localhost", port=4455, password=OBS_PASSWORD, timeout=3)
@@ -81,16 +106,11 @@ def handle_obs(command):
         print("OBS failed:", error)
 
 
-for command in read_commands():
-    settings = client.get_voice_settings()["data"]
 
-    if command == "deafen":
-        client.set_voice_settings(deaf=not settings["deaf"])
-    elif command == "mute":
-        if settings["mute"] or settings["deaf"]:
-            client.set_voice_settings(mute=False)
-            client.set_voice_settings(deaf=False)
-        else:
-            client.set_voice_settings(mute=True)
-    if command in ("record", "scene"):
+# for command in read_commands():
+for command in iter(lambda: input("> "), "q"):
+    if command in ("mute", "deafen"):
+        handle_discord(command)
+
+    elif command in ("record", "scene"):
         handle_obs(command)
